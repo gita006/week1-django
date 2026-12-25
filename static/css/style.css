@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f5;
+    color: #1f2933;
+}
+
+.navbar {
+    background-color: #1f2933;
+    padding: 1rem 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.75rem;
+}
+
+.nav-links a {
+    color: #d2dbe3;
+    text-decoration: none;
+    font-size: 0.98rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #2dd4bf;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem 6%;
+}
+
+.hero-card {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 4rem 2.5rem;
+    border-radius: 12px;
+    text-align: center;
+    border-top: 4px solid #0d9488;
+    box-shadow: 0 8px 24px rgba(31, 41, 51, 0.08);
+}
+
+.hero-card h1 {
+    font-size: 2.1rem;
+    color: #102a43;
+    margin-bottom: 0.85rem;
+}
+
+.hero-card p {
+    font-size: 1.05rem;
+    color: #52606d;
+}
+
+.footer {
+    background-color: #1f2933;
+    color: #d2dbe3;
+    text-align: center;
+    padding: 1.1rem;
+    font-size: 0.9rem;
+}
