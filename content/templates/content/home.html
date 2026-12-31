@@ -1,8 +1,120 @@
 {% extends 'base.html' %}
 {% block title %}Home | Public Website{% endblock %}
 {% block content %}
-<section class="hero-card">
-    <h1>Welcome to Public Website</h1>
-    <p>Professional assignment writing and academic support services.</p>
+
+<!-- 1. Main Banner -->
+<section class="hero">
+    <h1>Academic Support Built for Your Deadlines</h1>
+    <p>Clear, structured assignment writing, research guidance, and editing support tailored to your course requirements.</p>
+    <div class="hero-actions">
+        <a href="{% url 'order_create' %}" class="btn-primary">Submit Order</a>
+        <a href="{% url 'pricing' %}" class="btn-outline-light">View Pricing</a>
+    </div>
 </section>
+
+<!-- 2. Short Introduction -->
+<section class="section intro">
+    <h2>Who We Are</h2>
+    <p>Public Website helps students and researchers turn complex topics into well-structured, submission-ready work. Whether you need outlining, proofreading, or full assignment assistance, our workflow keeps everything transparent from start to finish.</p>
+</section>
+
+<!-- 3. Service Highlights -->
+<section class="section section-alt">
+    <h2>Service Highlights</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Assignment Writing</h3>
+            <p>Custom, well-organized assignments aligned with your rubric and citation style.</p>
+        </div>
+        <div class="card">
+            <h3>Research & Reports</h3>
+            <p>Structured literature reviews, case studies, and technical reports with clear formatting.</p>
+        </div>
+        <div class="card">
+            <h3>Editing & Proofreading</h3>
+            <p>Grammar, clarity, and structure improvements to polish your existing drafts.</p>
+        </div>
+    </div>
+    <div class="center-cta">
+        <a href="{% url 'services' %}" class="btn-secondary">Explore All Services</a>
+    </div>
+</section>
+
+<!-- 4. Benefits -->
+<section class="section">
+    <h2>Why Choose Us</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>On-Time Delivery</h3>
+            <p>Track milestones easily so you always have time to review before submission.</p>
+        </div>
+        <div class="card">
+            <h3>Original Work</h3>
+            <p>Every draft is written to match your specific instructions and academic level.</p>
+        </div>
+        <div class="card">
+            <h3>Direct Support</h3>
+            <p>Quick answers for enquiries, revisions, and order updates.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. Process Explanation -->
+<section class="section section-alt">
+    <h2>How It Works</h2>
+    <div class="grid-3">
+        <div class="card step-card">
+            <span class="step-num">1</span>
+            <h3>Create an Account</h3>
+            <p>Register in seconds to manage your orders and updates in one place.</p>
+        </div>
+        <div class="card step-card">
+            <span class="step-num">2</span>
+            <h3>Submit Requirements</h3>
+            <p>Share your topic, deadline, word count, and any reference files.</p>
+        </div>
+        <div class="card step-card">
+            <span class="step-num">3</span>
+            <h3>Review & Download</h3>
+            <p>Receive your completed work on schedule and request edits if needed.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. Pricing Call-to-Action -->
+<section class="cta-banner">
+    <h2>Ready to Get Started?</h2>
+    <p>Check our flexible pricing plans or create your free customer account today.</p>
+    <div class="hero-actions">
+        <a href="{% url 'pricing' %}" class="btn-primary">See Pricing</a>
+        <a href="{% url 'customer_register' %}" class="btn-outline-light">Register Now</a>
+    </div>
+</section>
+
+<!-- 7. FAQs Preview -->
+<section class="section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+        <div class="faq-item">
+            <h3>How do I place an order?</h3>
+            <p>Click "Submit Order" or register for a customer account to send your assignment details.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Can I request revisions?</h3>
+            <p>Yes, you can reach out through the Contact page or your account panel for adjustments.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How is pricing calculated?</h3>
+            <p>Pricing depends on the service type, length, and deadline. Visit the Pricing page for an overview.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 8. Contact Call-to-Action -->
+<section class="section section-alt contact-cta">
+    <h2>Have Questions Before Ordering?</h2>
+    <p>Send us an enquiry and our team will help you choose the right service.</p>
+    <a href="{% url 'contact' %}" class="btn-primary">Contact Us</a>
+</section>
+
 {% endblock %}

@@ -1,5 +1,7 @@
 from django.urls import path
+from . import views
 
 urlpatterns = [
-    # App routes will be added here in upcoming weeks
+    path('login/', views.login_view, name='customer_login'),
+    path('register/', views.register_view, name='customer_register'),
 ]

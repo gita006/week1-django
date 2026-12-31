@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Pricing | Public Website{% endblock %}
+{% block content %}
+<section class="page-card">
+    <h1>Pricing Plans</h1>
+    <p>Simple, transparent pricing for every assignment type.</p>
+    <a href="{% url 'order_create' %}" class="btn-primary">Submit an Order</a>
+</section>
+{% endblock %}

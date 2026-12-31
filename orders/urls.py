@@ -1,5 +1,6 @@
 from django.urls import path
+from . import views
 
 urlpatterns = [
-    # App routes will be added here in upcoming weeks
+    path('new/', views.order_create, name='order_create'),
 ]

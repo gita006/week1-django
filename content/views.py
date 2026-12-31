@@ -6,6 +6,9 @@ def home(request):
 def services(request):
     return render(request, 'content/services.html')
 
+def pricing(request):
+    return render(request, 'content/pricing.html')
+
 def about(request):
     return render(request, 'content/about.html')
 
